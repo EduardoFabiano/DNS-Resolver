@@ -13,7 +13,7 @@ cd DNS-Resolver
 
 Execute with:
 
-dns-resolver.py
+python dns-resolver.py
 ```
 # Technology Used:
 
