@@ -1,18 +1,20 @@
-Name
+Computer Network
 
-# Name of project
+# DNS Resolver
 
 # Description:
 
+this script resolves Domain Name System (DNS) entries using URLs, IP addresses, and domains.
+
 # Installation:
 ```bash
-git clone https://github.com/EduardoFabiano (repository name)
-cd Repository-Name
+git clone https://github.com/EduardoFabiano/DNS-Resolver
+cd DNS-Resolver
 
 Execute with:
 
-repository name.extension
+dns-resolver.py
 ```
 # Technology Used:
 
-Programming language (name)
+Programming language Python
