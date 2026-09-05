@@ -4,7 +4,7 @@ Computer Network
 
 # Description:
 
-this script resolves Domain Name System (DNS) entries using URLs, IP addresses, and domains. Note: Abuse of this program may violate cybersecurity laws.
+This script resolves Domain Name System (DNS) entries using URLs, IP addresses, and domains. Note: Abuse of this program may violate cybersecurity laws.
 
 # Installation:
 ```bash
